@@ -1,4 +1,4 @@
-```markdown
+
 # Sistema de Inventario - Pruebas Automatizadas E2E
 
 Aplicación web para administrar productos hecha con Spring Boot, Angular y MySQL, acompañada de una suite de pruebas automatizadas End-to-End (E2E) implementada con Selenium, JUnit 5, ExtentReports y el patrón Page Object Model (POM).
@@ -125,4 +125,4 @@ Las rutas de `/api/productos` requieren autenticación Basic si se prueban desde
 
 ```
 
-```
+
